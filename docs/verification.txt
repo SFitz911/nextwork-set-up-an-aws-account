@@ -1,0 +1,19 @@
+$ PATH=/workspace/nextwork-portfolio/.venv/bin:$PATH TF_PLUGIN_CACHE_DIR=/workspace/nextwork-portfolio/tf-plugin-cache ./local-test.sh
+
+Success! The configuration is valid.
+
+Apply complete! Resources: 3 added, 0 changed, 0 destroyed.
+admin_user = "nextwork-iam-admin"
+budgets = [
+  "My Zero-Spend Budget",
+  "Monthly Cost Budget",
+]
+created budget: My Zero-Spend Budget 0.01 USD/month
+created budget: Monthly Cost Budget 10 USD/month
+PASS: zero-spend and monthly budgets exist (['Monthly Cost Budget', 'My Zero-Spend Budget'])
+PASS: zero-spend budget limit is $0.01/month
+PASS: IAM admin user created
+PASS: strong password policy (14+ chars, all classes)
+ALL 4 CHECKS PASSED
+
+[exit code 0]

@@ -1,0 +1,16 @@
+=== REAL AWS ACCOUNT EVIDENCE  2026-12-02 20:04 CST ===
+Account created 2026-12-02 (isolated learning account, paid pay-as-you-go plan, Basic support plan).
+$ aws sts get-caller-identity --query Arn
+arn:aws:iam::<ACCOUNT_ID>:user/nextwork-cli
+$ aws iam list-attached-user-policies --user-name nextwork-cli
+AdministratorAccess
+$ aws budgets describe-budgets
+nextwork-50-cap	50.0	USD	MONTHLY	COST
+$ aws budgets describe-notifications-for-budget --budget-name nextwork-50-cap   (thresholds are % of $50 -> $5 / $20 / $40 actual, $50 forecast)
+ACTUAL	GREATER_THAN	10.0	None
+ACTUAL	GREATER_THAN	40.0	None
+ACTUAL	GREATER_THAN	80.0	None
+FORECASTED	GREATER_THAN	100.0	None
+$ aws iam get-account-summary  (AccountMFAEnabled = root MFA)
+0
+Free Tier usage alerts: enabled in Billing preferences during sign-up (console setting, no CLI read API).
